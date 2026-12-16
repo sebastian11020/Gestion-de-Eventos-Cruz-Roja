@@ -525,7 +525,7 @@ export class EventService {
       },
     });
     assertFound(event, 'No se encontro el evento especificado');
-    return dayjs(event.start_date).diff(dayjs(), 'hour', true) > 8;
+    return dayjs(event.start_date).diff(dayjs(), 'hour', true) > 1;
   }
 
   private async enrollmentCoordinatorEvent(
